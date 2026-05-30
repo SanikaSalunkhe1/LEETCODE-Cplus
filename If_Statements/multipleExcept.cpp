@@ -12,3 +12,9 @@ int main() {
     }
     return 0;
 }
+
+
+
+//for(int i=1; i<=5; i++) {
+//  cout<<i<<",";       -> 1 2 3 4
+//}
