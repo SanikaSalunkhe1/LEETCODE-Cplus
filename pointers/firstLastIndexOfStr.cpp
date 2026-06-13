@@ -9,7 +9,7 @@ void firstAndLastIndex(string s , char ch , int *first , int *last) {
             break;
         }
     }
-    
+      
     for(int i=s.size()-1; i>=0 ; i--) {
         if(s[i] == ch) {
             *last = i;
