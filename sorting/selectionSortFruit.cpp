@@ -7,7 +7,7 @@
 #include<iostream>
 #include<vector>
 #include<string>
-
+#include<cstring>
 
 void selectionSort(char fruit[][60]  , int n) {
 
