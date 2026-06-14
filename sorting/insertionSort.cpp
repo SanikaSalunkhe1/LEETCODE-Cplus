@@ -1,31 +1,29 @@
-//Repeatedly find the min ele in unsorted array and place it at beginning untill array is sorted.
-
 #include<iostream>
 #include<vector>
+
 using namespace std;
 
-void selectionSort(vector<int> &v) {
+void insertionSort(vector<int> &v) {
 
     int n= v.size();
 
-    for(int i=0; i< n-1; i++) {
-        int min_index = i;
-        for(int j = i+1 ; j< n; j++) {
-            if(v[j] < v[min_index]) {
-                min_index = j;
-            }
-        }
+    for(int i=1; i< n; i++) {                //traverse from 2nd ele bcoz single ele is already considered as sorted.
+        int curr_ele = v[i];                 //store curr ele -> 2nd
 
-        //placing the min ele in arr
-        if( i != min_index) {
-            swap(v[i] , v[min_index]);
-        }
-     }
+        //find the correct position for ele
+        int j = i-1;                          //start comparing with prev ele
+        while( j >= 0 && v[j] > curr_ele ) {
+            v[j+1] = v[j];                    //shift larger ele at right
+            j--;
+        } 
+        v[j+1] = curr_ele;                     //insert curr ele
+    }
+
     return;
 }
 
 
-int main () {
+int main() {
 
     int n;
     cin>>n;
@@ -35,14 +33,11 @@ int main () {
         cin>>v[i];
     }
 
-    selectionSort(v);
-    for(int i=0; i<n; i++) {
+    insertionSort(v);
+    for(int i=0; i<n; i++){
         cout<<v[i]<<" ";
     }
     cout<<endl;
 
     return 0;
 }
-
-//find smallest ele from unsorted part
-//places it at correct position in sorted part
