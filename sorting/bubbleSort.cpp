@@ -1,3 +1,5 @@
+//In bubble sort , we compare adjacent elements and swap them if they are in wrong order.
+
 #include<iostream>
 #include<vector>
 using namespace std;

@@ -1,3 +1,6 @@
+//In insertion sort. we assume 1st ele is sorted. then one by one we take next ele and insert it into its correct pos
+//in the already sorted part of array.
+
 #include<iostream>
 #include<vector>
 

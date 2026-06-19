@@ -1,4 +1,10 @@
 //Write a program to find the kth smallest ele in an array using quicksort.
+// 1. Choose a Pivot
+// 2. Place Pivot at its correct position
+// 3. Put smaller elements on left
+// 4. Put larger elements on right
+// 5. Recursively sort left and right parts
+
 
 #include<iostream>
 #include<vector>
