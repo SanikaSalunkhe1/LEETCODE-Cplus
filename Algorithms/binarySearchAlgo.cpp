@@ -28,10 +28,22 @@ int binarySearch(vector<int> &input , int target) {
 
 int main(){
 
-    vector<int> input { 2 , 4, 5 ,7, 15 ,24 , 45 , 50};
-    int target = 15;
+    // vector<int> input { 2 , 4, 5 ,7, 15 ,24 , 45 , 50};
+    // int target = 15;
 
+    // cout<<binarySearch(input , target)<<endl;
+
+    int n;
+    cin>>n;
+    vector<int> input;
+    for(int i=0; i<n; i++) {
+        int x;
+        cin>>x;
+        input.push_back(x);
+    }
+    int target ;
+    cin>>target;
     cout<<binarySearch(input , target)<<endl;
-
+    
     return 0;
 }
