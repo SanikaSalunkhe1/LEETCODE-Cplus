@@ -1,4 +1,4 @@
-//Search ele in rotated arr with the duplicated ele. Return 2 if ele is found. else return -1;
+//Search ele in rotated arr with the duplicated ele. Return 1 if ele is found. else return -1;
 //ip : 0 , 0 , 5 , 4 , 6, 7   
 //target : 5
 //op : 1
