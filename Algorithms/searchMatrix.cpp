@@ -59,3 +59,26 @@ int main() {
 
 // row = index / number_of_columns
 // col = index % number_of_columns
+
+
+// Index : Value
+
+// 0 -> 1
+// 1 -> 3
+// 2 -> 5
+// 3 -> 7
+// 4 -> 10
+// 5 -> 11
+// 6 -> 12
+// 7 -> 13
+// 8 -> 23
+// 9 -> 34
+// 10 -> 45
+// 11 -> 56
+
+// Suppose mid = 5
+
+// row = 5 / 4 = 1
+// col = 5 % 4 = 1
+
+// arr[1][1] = 11
