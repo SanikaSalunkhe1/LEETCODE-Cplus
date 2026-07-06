@@ -1,5 +1,6 @@
 //Given the head of a singly linked list, reverse the list and return the reveresed list.
 // terative reversal using three pointers
+//tc -> o(n) and sc-> o(1)
 
 #include<iostream>
 using namespace std;
