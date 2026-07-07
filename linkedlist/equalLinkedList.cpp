@@ -1,3 +1,6 @@
+//Given 2 linked lists tell if they are equal or not. 
+//two LL are equal if they hv same data and arrangement of data is also sm.
+
 #include<iostream>
 using namespace std;
 
