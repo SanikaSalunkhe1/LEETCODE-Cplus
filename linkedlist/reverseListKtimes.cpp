@@ -1,6 +1,6 @@
 //Given the head of a linked list, reverse the nodes of list k at a time and return the modified list.
 // terative reversal using pointers method
-//tc -> o(n) and sc-> o(1)
+//tc -> o(n) and Space = O(n/k)
 
 #include<iostream>
 using namespace std;
