@@ -51,10 +51,25 @@ void display(Node* head) {
 //using recursion method(recursively case)
 
 Node* reverseKLL(Node* &head , int k) {
+
+    //check whether k nodes are available
+    Node* temp = head;
+    int count = 0;
+
+    while(temp != NULL && count < k) {
+        temp = temp->next;
+        count++;
+    }
+
+    //less than k nodes
+    if(count < k) {
+        return head;
+    }
+
+    //reverse first k nodes
     Node* prevPtr = NULL;
     Node* currPtr = head;
 
-    int count = 0;
     while(currPtr != NULL && count < k) {
         Node* nextPtr = currPtr->next;
         currPtr->next = prevPtr;
@@ -63,12 +78,13 @@ Node* reverseKLL(Node* &head , int k) {
         count++;
     }
 
+    //reverse remaining list
     if(currPtr != NULL) {
         Node* new_head = reverseKLL(currPtr , k);
         head->next = new_head;
     }
     return prevPtr;      //prevPtr is now the new head of the reversed linked list
-}
+};
 
 
 int main() {
