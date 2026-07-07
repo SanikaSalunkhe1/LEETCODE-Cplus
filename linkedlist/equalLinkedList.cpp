@@ -17,15 +17,22 @@ void insertAtHead(Node* &head , int val) {
     head = new_node;
 };
 
-void insertAtTail(Node* &head , int val) {
+void insertAtTail(Node* &head, int val) {
     Node* new_node = new Node(val);
 
-    Node* temp = head;
-    while(temp->next != NULL) {
-        temp = temp->next;      //move to next node
+    if(head == NULL) {
+        head = new_node;
+        return;
     }
-    temp->next = new_node;             //temp has reached last node so we can add new node after it.
-};
+
+    Node* temp = head;
+
+    while(temp->next != NULL) {
+        temp = temp->next;
+    }
+
+    temp->next = new_node;
+}
 
 void display(Node* head) {
     Node* temp = head;
@@ -38,19 +45,45 @@ void display(Node* head) {
 };
 
 
+bool checkEqualLinkedList(Node* head1 , Node* head2) {
+    Node* ptr1 = head1;
+    Node* ptr2 = head2;
+
+    while(ptr1 != NULL && ptr2 != NULL) {
+
+        if(ptr1->val != ptr2->val) {
+            return false;
+        }
+
+        ptr1 = ptr1->next;
+        ptr2 = ptr2->next;
+    }
+
+    //at this pt either ptr1 is null or ptr2 is null or both null.
+    return (ptr1 == NULL &&  ptr2 == NULL);
+
+}
 
 int main() {
-    Node* head = NULL;
-
-    insertAtHead(head , 2);
-    display(head);
-
-    insertAtHead(head , 1);
-    display(head);
-
-    insertAtTail(head , 3);
-    display(head);
     
+    Node* head1 = NULL;
+    Node* head2 = NULL;
+
+    insertAtTail(head1,1);
+    insertAtTail(head1,2);
+    insertAtTail(head1,3);
+    insertAtTail(head1,4);
+
+    insertAtTail(head2,1);
+    insertAtTail(head2,2);
+    insertAtTail(head2,3);
+    insertAtTail(head2,4);
+
+    display(head1);
+    display(head2);
+
+    cout << checkEqualLinkedList(head1, head2);
+
 
     return 0;
 }
