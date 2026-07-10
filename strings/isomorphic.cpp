@@ -8,6 +8,8 @@ using namespace std;
 
 bool isIsomorphic(string s1 ,string s2) {
 
+    // create two vectors of size 128 and initialize every element with -1.   
+    //ascll has 128 chars numbered from 0 to 127
     vector<int> v1(128 , -1);
     vector<int> v2(128 , -1);
 
