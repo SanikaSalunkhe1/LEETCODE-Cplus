@@ -17,7 +17,7 @@ class Node{
 };
 
 //insert at head
-void insertAtHead(Node* head , int val) {
+void insertAtHead(Node* &head , int val) {
     Node* new_node = new Node(val);
 
     new_node->next = head;
