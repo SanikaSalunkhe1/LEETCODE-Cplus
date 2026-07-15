@@ -44,6 +44,8 @@ Node* reorderLinkedList(Node* &head) {
     Node* slow = head;
     Node* fast = head;
 
+
+    //if it is null
     while(fast && fast->next) {
         slow = slow->next;
         fast = fast->next->next;
