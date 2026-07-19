@@ -88,20 +88,10 @@ int main() {
     doublyLinkedList dll;
 
     dll.insertAtEnd(1);
-    dll.display();
-
     dll.insertAtEnd(2);
-    dll.display();
-
     dll.insertAtEnd(3);
-    dll.display();
-
     dll.insertAtEnd(3);
-    dll.display();
-
     dll.insertAtEnd(2);
-    dll.display();
-
     dll.insertAtEnd(1);
     dll.display();
 
@@ -110,6 +100,6 @@ int main() {
     } else{
         cout<<"Not Palindrome\n";
     }
-    
+
     return 0;
 }
