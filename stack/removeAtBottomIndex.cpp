@@ -10,7 +10,7 @@ void removeAtBottom(stack<int> &st) {
 
     while(st.size() != 1) {
         int curr = st.top();
-        st.pop()l
+        st.pop();
         temp.push(curr);
     }
     st.pop();
