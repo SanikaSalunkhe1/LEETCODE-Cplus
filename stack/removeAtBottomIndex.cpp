@@ -32,5 +32,12 @@ int main() {
     st.push(4);
     st.push(5);
 
+    removeAtBottom(st);
+    while(!st.empty()) {
+        int curr = st.top();
+        st.pop();
+        cout<<curr<<endl;
+    }
+
     return 0;
 }
